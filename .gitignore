@@ -1,0 +1,25 @@
+# venv
+.venv/
+
+# secrets
+.env
+
+# python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# input / output data
+input/
+output/
+output_merged/
+
+# claude
+.claude/
+CLAUDE.md
+
+# ide
+.vscode/
+.idea/
+*.swp
+*.swo
